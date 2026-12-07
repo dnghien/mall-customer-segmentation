@@ -1,0 +1,8 @@
+# Paper is submitted separately
+paper/
+figures/paper/
+
+# Python / Jupyter
+.venv/
+__pycache__/
+.ipynb_checkpoints/

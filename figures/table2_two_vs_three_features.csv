@@ -1,0 +1,7 @@
+,"Two features (income, spending)",Three features (+ age)
+Chosen k,5,6
+Evidence for k,Elbow and silhouette agree,Silhouette only; no clear elbow
+Best mean silhouette,0.555 (reasonable),0.428 (weak)
+"Stability, 20 seeds",20/20 identical (min ARI 1.000),5/20 identical (min ARI 0.944)
+Interpretation,"5 segments, each a distinct income-spending profile",Same 4 corner segments; average segment split into younger / older
+Agreement between solutions (ARI),0.700,0.700
