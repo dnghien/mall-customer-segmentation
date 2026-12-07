@@ -1,10 +1,5 @@
 # Segmenting Mall Customers by Income and Spending Behaviour
 
-**A K-means clustering approach with visual validation**
-
-Version 1.5 · 7 December 2026
-
----
 
 ## 1. What this project does
 
